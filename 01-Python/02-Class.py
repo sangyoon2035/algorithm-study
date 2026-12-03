@@ -1,9 +1,8 @@
 """
-Python Class (Part 2, pp. 8-12)
-핵심 아이디어: 생성자와 self를 이용하여 객체별 데이터를 관리한다.
-시간복잡도: adder, Point 덧셈 O(1) (고정 크기 수치 연산 기준, 코드 분석)
+Class
+핵심 아이디어: self로 객체의 데이터를 관리하고 특수 메서드를 정의한다.
+시간복잡도: 아래 수치 연산 O(1)
 """
-
 class Calculator:
     def __init__(self):
         self.result = 0
@@ -11,6 +10,14 @@ class Calculator:
     def adder(self, num):
         self.result += num
         return self.result
+
+
+cal1 = Calculator()
+print(cal1.adder(3))
+print(cal1.adder(4))
+cal2 = Calculator()
+print(cal2.adder(3))
+print(cal2.adder(7))
 
 
 class Point:
@@ -27,15 +34,6 @@ class Point:
         return Point(x, y)
 
 
-if __name__ == '__main__':
-    cal1 = Calculator()
-    print(cal1.adder(3))
-    print(cal1.adder(4))
-
-    cal2 = Calculator()
-    print(cal2.adder(3))
-    print(cal2.adder(7))
-
-    p1 = Point(2, 3)
-    p2 = Point(-1, 2)
-    print(p1 + p2)
+p1 = Point(2, 3)
+p2 = Point(-1, 2)
+print(p1 + p2)
