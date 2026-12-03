@@ -1,7 +1,7 @@
 """
 Merge Sort
 핵심 아이디어: 리스트를 반으로 나누어 정렬한 후 병합한다.
-시간복잡도: O(n log n)
+시간복잡도: O(n log n), 최악의 경우 O(n^2)
 """
 def merge_sort(arr):
     if len(arr) <= 1:
